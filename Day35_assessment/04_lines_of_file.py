@@ -1,0 +1,5 @@
+file = open("students.txt", "r")
+data=file.readlines()
+length=len(data)
+print(length)
+file.close()
