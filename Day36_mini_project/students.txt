@@ -1,0 +1,20 @@
+ID: 101
+Name: Sai
+Age: 19
+Department: cs
+
+ID: 102
+Name: Benazeer
+Age: 20
+Department: B.com
+
+ID: 103
+Name: uma
+Age: 18
+Department: viscom
+
+ID: 104
+Name: monisha
+Age: 18
+Department: B.com
+
