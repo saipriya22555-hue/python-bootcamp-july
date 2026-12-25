@@ -1,0 +1,5 @@
+word=input("Enter the word:")
+print("first character:",word[0])
+print("Last character:",word[-1])
+print("middle character:",word[int(len(word)/2)])
+print("length of string",len(word))
